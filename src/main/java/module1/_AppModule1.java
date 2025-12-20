@@ -1,6 +1,6 @@
 package module1;
 
-class Module1 {
+class _AppModule1 {
     public static void main(String[] args) {
 
         var component = new MuttableComponent(25);

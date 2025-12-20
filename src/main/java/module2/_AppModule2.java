@@ -8,7 +8,7 @@ import java.util.Scanner;
 
 import static java.lang.System.out;
 
-class Module2 {
+class _AppModule2 {
     static final String FILEPATH = "src/main/resources/students.txt";
 
     private static List<Student> loadStudentsFromFile(String filename) {
